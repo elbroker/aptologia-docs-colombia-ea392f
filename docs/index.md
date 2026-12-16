@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina — Aptología (1521 estudios)
+# Estudios de vivienda: Colombia — Aptología (1523 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -988,6 +988,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Calamuchita (Argentina) vs Saint-Hilaire-de-Riez (Francia): Saint-Hilaire-de-Riez (Francia) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-calamuchita-ar-vs-saint-hilaire-de-riez-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-saint-hilaire-de-riez-fr>
 - [Venta en Calamuchita (Argentina) vs Strasbourg (Francia): Strasbourg (Francia) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-calamuchita-ar-vs-strasbourg-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-strasbourg-fr>
 - [Venta en Calamuchita (Argentina) vs Vannes (Francia): Vannes (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-calamuchita-ar-vs-vannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-calamuchita-ar-vs-vannes-fr>
+- [Venta en Cali (Colombia) vs Saint-Étienne (Francia): Cali (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-saint-etienne-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-saint-etienne-fr>
 - [Venta en Cali (Colombia): con ascensor el m² cuesta 6,5 % más (diciembre de 2026)](prima-ascensor-venta-cali-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-cali-colombia>
 - [Venta en Cali (Colombia): con vista el m² cuesta 29,2 % más (diciembre de 2026)](prima-vista-venta-cali-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-vista-venta-cali-colombia>
 - [Venta en Campana (Argentina) vs Junín (Argentina): Campana (Argentina) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-campana-vs-junin.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-campana-vs-junin>
@@ -1047,6 +1048,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Chascomus (Argentina) vs São José (Brasil): São José (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chascomus-ar-vs-sao-jose-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chascomus-ar-vs-sao-jose-br>
 - [Venta en Chascomus (Argentina) vs Vila do Conde (Portugal): Vila do Conde (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-chascomus-ar-vs-vila-do-conde-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chascomus-ar-vs-vila-do-conde-pt>
 - [Venta en Chía (Colombia) vs Le Havre (Francia): Le Havre (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-le-havre-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-le-havre-fr>
+- [Venta en Chía (Colombia) vs Madalena (Portugal): Madalena (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-madalena-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-madalena-pt>
 - [Venta en Chía (Colombia) vs Petrópolis (Brasil): Chía (Colombia) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-petropolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-petropolis-br>
 - [Venta en Chía (Colombia) vs Vicente López (Argentina): Vicente López (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-vicente-lopez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-vicente-lopez-ar>
 - [Venta en Cipolletti (Argentina) vs Conselheiro Lafaiete (Brasil): Cipolletti (Argentina) es 4,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cipolletti-ar-vs-conselheiro-lafaiete-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cipolletti-ar-vs-conselheiro-lafaiete-br>
